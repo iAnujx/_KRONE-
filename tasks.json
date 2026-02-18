@@ -1,0 +1,76 @@
+{
+  "tasks": [
+    {
+      "id": "task-16",
+      "title": "Create Regex Tester Tool",
+      "status": "pending",
+      "description": "Regex tester with: Pattern input, Test string input, Flags (g,i,m), Highlight matches, Show match count, Common regex examples. Route: /tools/regex-tester"
+    },
+    {
+      "id": "task-19",
+      "title": "Create Image Resizer Tool",
+      "status": "pending",
+      "description": "Image resizer/compressor: Pick image from gallery, Set width/height or percentage, Quality slider, Preview, Save resized image locally. Use expo-image-manipulator. Route: /tools/image-resizer"
+    },
+    {
+      "id": "task-20",
+      "title": "Create Image Converter Tool",
+      "status": "pending",
+      "description": "Image format converter: Pick image, Convert between JPG/PNG/WebP, Quality settings, Save converted image. Offline processing. Route: /tools/image-converter"
+    },
+    {
+      "id": "task-21",
+      "title": "Create AI Image Generator Tool",
+      "status": "pending",
+      "description": "AI image generator (API-based): Prompt input, Style selector, Generate button, Loading state with skeleton, Display generated image, Download button. Call /api/generate-image endpoint. Route: /tools/ai-image-generator"
+    },
+    {
+      "id": "task-22",
+      "title": "Create Video Converter Tool",
+      "status": "pending",
+      "description": "Video converter UI: Pick video, Format selector (MP4/MOV/AVI), Quality options, Convert button, Progress indicator, Download result. Show API integration structure. Route: /tools/video-converter"
+    },
+    {
+      "id": "task-23",
+      "title": "Create AI Video Generator Tool",
+      "status": "pending",
+      "description": "AI video generator (API-based): Prompt input, Duration selector, Style options, Generate button, Loading state, Display video player, Download button. Call /api/generate-video endpoint. Route: /tools/ai-video-generator"
+    },
+    {
+      "id": "task-24",
+      "title": "Create Audio Converter Tool",
+      "status": "pending",
+      "description": "Audio converter UI: Pick audio file, Format selector (MP3/WAV/AAC), Bitrate options, Convert button, Progress indicator, Play preview, Download. Route: /tools/audio-converter"
+    },
+    {
+      "id": "task-25",
+      "title": "Create Image to PDF Tool",
+      "status": "pending",
+      "description": "Image to PDF converter (API-based): Pick multiple images, Reorder images, Page size selector, Convert button, Loading state, Download PDF. Call /api/convert/image-to-pdf endpoint. Route: /tools/image-to-pdf"
+    },
+    {
+      "id": "task-26",
+      "title": "Create PDF to Image Tool",
+      "status": "pending",
+      "description": "PDF to Image converter (API-based): Upload PDF, Select pages or all, Format selector (JPG/PNG), Convert button, Loading state, Download images. Call /api/convert/pdf-to-image endpoint. Route: /tools/pdf-to-image"
+    },
+    {
+      "id": "task-27",
+      "title": "Create DOC to PDF Tool",
+      "status": "pending",
+      "description": "DOC/DOCX to PDF converter (API-based): Upload document, Convert button, Loading state, Preview PDF, Download. Call /api/convert/doc-to-pdf endpoint. Route: /tools/doc-to-pdf"
+    },
+    {
+      "id": "task-28",
+      "title": "Create PPT to PDF Tool",
+      "status": "pending",
+      "description": "PPT/PPTX to PDF converter (API-based): Upload presentation, Quality options, Convert button, Loading state, Download PDF. Call /api/convert/ppt-to-pdf endpoint. Route: /tools/ppt-to-pdf"
+    },
+    {
+      "id": "task-29",
+      "title": "Create XLS to PDF Tool",
+      "status": "pending",
+      "description": "XLS/XLSX to PDF converter (API-based): Upload spreadsheet, Sheet selector, Page orientation, Convert button, Loading state, Download PDF. Call /api/convert/xls-to-pdf endpoint. Route: /tools/xls-to-pdf"
+    }
+  ]
+}
